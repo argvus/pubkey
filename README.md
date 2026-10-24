@@ -1,5 +1,13 @@
 # GPG Software Integrity Key
 
+<div align="center">
+
+[![Pull requests](https://img.shields.io/github/issues-pr/argvus/pubkey)](https://github.com/argvus/pubkey/pulls)
+[![Issues](https://img.shields.io/github/issues/argvus/pubkey)](https://github.com/argvus/pubkey/issues)
+[![Last commit](https://img.shields.io/github/last-commit/argvus/pubkey)](https://github.com/argvus/pubkey/commits/main)
+
+</div>
+
 This repository contains and uses a **GPG public key** that serves as the basis for verifying the integrity and authenticity of the generated and distributed software.
 
 ---
